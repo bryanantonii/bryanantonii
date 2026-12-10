@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN/](https://www.linkedin.com/in/bryan-eduardo-de-antoni-da-silva-4b165b382/">
+  <a href="https://www.linkedin.com/in/bryan-eduardo-de-antoni-da-silva-4b165b382/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://www.instagram.com/SEU-INSTAGRAM/](https://www.instagram.com/bryan.antoni_/">
+  <a href="https://www.instagram.com/bryan.antoni_/">
     <img src="https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 </p>
