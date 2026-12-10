@@ -80,16 +80,17 @@ Sistema integrado de gerenciamento de clínica médica, desenvolvido em equipe c
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=bryanantonii&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanantonii&layout=compact&theme=github_dark&hide_border=true"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bryanantonii&theme=github_dark"/>
 </p>
 
----
-
-## 📈 Atividade de contribuições
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bryanantonii&theme=github_dark"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bryanantonii&theme=github_dark"/>
+</p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bryanantonii&theme=github-dark&hide_border=true"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bryanantonii&theme=github_dark"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bryanantonii&theme=github_dark&utcOffset=-3"/>
 </p>
 
 ---
